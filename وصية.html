@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Phone Lock</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: #1e1e1e;
+        color: white;
+        overflow: hidden;
+    }
+
+    #content {
+        text-align: center;
+        font-size: 10px;
+        max-width: 700px;
+        line-height: 1.8;
+        padding: 20px;
+        pointer-events: none; /* يمنع الفأرة من التفاعل */
+        user-select: none;   /* يمنع النسخ */
+    }
+
+    .background-text {
+        position: absolute;
+        font-size: 120px;
+        color: rgba(255,255,255,0.05);
+        font-weight: bold;
+        white-space: nowrap;
+        user-select: none;
+        pointer-events: none;
+    }
+</style>
+</head>
+<body>
+
+<div class="background-text">DARK CASES</div>
+
+<div id="content">
+لم أكن أعلم حقيقة ما كنا نستثمر فيه…<br><br>
+على الأقل، ليس في البداية. كل شيء كان يبدو نظيفًا… منظمًا… ومقنعًا.<br>
+أو ربما كنت أختار أن لا أرى الحقيقة.<br><br>
+هناك مشروع… مشروع لا وجود له على الورق.<br>
+لا سجلات، لا موافقات، لا أثر له في أي تقرير رسمي…<br>
+ومع ذلك، آثاره موجودة… وبشكل لا يمكن تجاهله.<br><br>
+كنت أظن أنني محاط بأشخاص يمكن الوثوق بهم.<br>
+كنت مخطئًا.<br><br>
+لم أكن أعلم أنه سيخونني… ليس بهذه الطريقة.<br>
+لم أكن أعلم أن الولاء هنا مؤقت… وأن لكل شيء ثمنه.<br><br>
+لم أكن أعلم أنها قد باعت كل شيء مسبقًا…<br>
+بابتسامة هادئة، وتوقيعات لا يُفترض أن يراها أحد.<br><br>
+أما القانون… فكنت أعتقد أنه سيحميني.<br>
+لكن يبدو أن هناك من لا يدافع عن الحقيقة… بل يدفنها.<br><br>
+حاولت الانسحاب…<br>
+فقيل لي إن بعض الأبواب لا تُفتح مرتين…<br>
+وإن الخروج ليس خيارًا يُسمح به.<br><br>
+الآن… هناك شخص لا أعرفه.<br>
+بلا اسم… بلا وجه…<br>
+مجرد حضور يقترب أكثر مع كل يوم.<br><br>
+إذا حدث لي شيء…<br>
+فليكن واضحًا أن هذا لم يكن خياري.<br><br>
+هناك من يراقب…<br>
+وهناك من يقرر من يبقى…<br>
+ومن يختفي.
+</div>
+
+<script>
+    // تعطيل القائمة اليمنى للفأرة
+    document.addEventListener('contextmenu', function(e) {
+        e.preventDefault();
+    });
+
+    // تعطيل نسخ النصوص
+    document.addEventListener('copy', function(e) {
+        e.preventDefault();
+    });
+
+    // تعطيل التحديد بواسطة الماوس
+    document.addEventListener('mousedown', function(e) {
+        e.preventDefault();
+    });
+</script>
+
+</body>
+</html>
